@@ -25,16 +25,31 @@ The notebook dynamically fetches the data from the raw GitHub URL. However, a lo
 2. **Data Cleaning:** Ensuring data quality (no missing values were found in this dataset).
 3. **Univariate Analysis:** Analyzing the distribution of individual features (e.g., age distribution, BMI spread, charge distribution).
 4. **Bivariate & Multivariate Analysis:** Exploring relationships between features and the target variable (`charges`), such as the impact of smoking, BMI, and age on medical costs.
-5. **Feature Engineering:** Creating new categorical bins (e.g., Age Groups) for deeper group-by analysis.
+5. **Feature Engineering:** Creating a new `risk_group` category based on Smoking Status and BMI to uncover interaction effects.
+
+---
+
+## 📊 Executive Dashboard
+*Below is the 2x2 dashboard summarizing the most critical findings:*
+
+![Executive Dashboard](reports/figures/09_final_dashboard.png)
+*(For a full interactive view, you can open the `reports/01_exploratory_data_analysis.html` file in your browser.)*
+
+---
 
 ## 💡 Key Insights
 Based on the EDA, here are the most critical business findings:
-- **Smoking Status:** Smokers are charged significantly more (on average) than non-smokers, making it the strongest predictor of high medical costs.
-- **BMI & Smoking Interaction:** The combination of high BMI (obesity) and smoking leads to the highest medical charges.
-- **Age Correlation:** Medical charges show a steady upward trend with age, as expected.
-- **Regional Impact:** While costs vary slightly by region, the differences are not as drastic as the impact of smoking or age.
+- **Smoking Status:** Smokers are charged roughly **5 times more** on average than non-smokers, making it the strongest predictor of high medical costs.
+- **BMI & Smoking Interaction:** High BMI alone is not catastrophic, but the combination of high BMI (obesity) and smoking creates the absolute highest tier of medical charges.
+- **Demographics are Misleading:** Age, gender, region, and family size have very weak predictive power on their own.
+- **Data is Right-Skewed:** Because a small number of high-cost outliers drive the mean up, the **median** is the most reliable metric for typical pricing models.
 
-*(Visualizations supporting these insights can be found in the `notebooks/` and `reports/figures/` directories).*
+## 💼 Business Recommendations
+- **Risk-Based Pricing:** Insurance companies must heavily weight smoking status and BMI as the primary factors in premium calculation.
+- **Targeted Interventions:** Implement wellness programs specifically targeting smokers with high BMI, as this segment poses the highest financial risk.
+- **Data Strategy:** Avoid using basic demographics (gender, region, family size) as primary pricing variables, as they show weak statistical impact compared to lifestyle factors.
+
+---
 
 ## 🚀 How to Run
 
@@ -42,8 +57,6 @@ Based on the EDA, here are the most critical business findings:
    ```bash
    git clone https://github.com/PhysAch/insurance-cost-analysis.git
    cd insurance-cost-analysis
-   ```
-
 2. **Create a virtual environment (Optional but recommended):**
    ```bash
    python -m venv .venv
@@ -64,9 +77,7 @@ Based on the EDA, here are the most critical business findings:
    ```
    Navigate to `notebooks/01_exploratory_data_analysis.ipynb` and run the cells.
 
-## 📁 Project Structure
-```text
-insurance-cost-analysis/
+```insurance-cost-analysis/
 │
 ├── data/
 │   └── raw/
@@ -76,14 +87,23 @@ insurance-cost-analysis/
 │   └── 01_exploratory_data_analysis.ipynb  # Main analysis notebook
 │
 ├── reports/
-│   └── figures/                 # Exported visualizations
+│   ├── figures/                 # Exported visualizations (Dashboard, etc.)
+│   └── 01_exploratory_data_analysis.html   # Standalone HTML report
 │
 ├── .gitignore
 ├── README.md
 └── requirements.txt
 ```
+---
+
+### 🚀 Next Steps
+This cleaned and well-understood dataset provides a solid foundation for the next phase of the project: **Predictive Modeling**. In future updates, I will implement Machine Learning algorithms to predict medical charges.
 
 ## 👤 Author
-**Ahmad Cheshmbrah**
-- LinkedIn: www.linkedin.com/in/ahmad-cheshmbrah
-- GitHub: [@PhysAch](https://github.com/PhysAch)
+**Ahmad Cheshmbrah**  
+*Physics MSc | Aspiring Data Analyst*
+
+- **LinkedIn:** [linkedin.com/in/ahmad-cheshmbrah](https://www.linkedin.com/in/ahmad-cheshmbrah)
+- **GitHub:** [@PhysAch](https://github.com/PhysAch)
+- **Email:** ahmad.che.1996@gmail.com
+- **Location:** Mashhad, Iran
