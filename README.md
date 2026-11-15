@@ -96,8 +96,10 @@ Based on the EDA, here are the most critical business findings:
 ```
 ---
 
-### 🚀 Next Steps
-This cleaned and well-understood dataset provides a solid foundation for the next phase of the project: **Predictive Modeling**. In future updates, I will implement Machine Learning algorithms to predict medical charges.
+### 🚀 Next Steps & Future Roadmap
+This repository currently covers the **EDA phase**. Future updates planned for this project include:
+- **Advanced Statistics:** Applying inferential tests (T-test), Log transformations, and Spearman correlation.
+- **Predictive Modeling:** Implementing Machine Learning models (e.g., Random Forest) to forecast medical charges.
 
 ## 👤 Author
 **Ahmad Cheshmbrah**  
