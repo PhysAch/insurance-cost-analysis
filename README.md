@@ -103,7 +103,7 @@ This repository currently covers the **EDA phase**. Future updates planned for t
 
 ## 👤 Author
 **Ahmad Cheshmbrah**  
-*Physics MSc | Aspiring Data Analyst*
+*Physics MSc | Data Analyst*
 
 - **LinkedIn:** [linkedin.com/in/ahmad-cheshmbrah](https://www.linkedin.com/in/ahmad-cheshmbrah)
 - **GitHub:** [@PhysAch](https://github.com/PhysAch)
